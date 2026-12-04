@@ -1,0 +1,3 @@
+Name:suyash deo
+department: computer science
+year:symsc cs
